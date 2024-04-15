@@ -7,26 +7,25 @@ De design challenge voor dit project is [hier](https://github.com/fdnd-agency/de
 
 # Inhoudsopgave
 
-- [Analyseren](https://github.com/TygoWolven/Sprint10-Enhanced-Wbesite/wiki/1.-Analyseren)
-- [Week 1](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Analyseren#week-1)
-- [Week 2](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Analyseren#week-2)
+## [Analyseren](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Analyseren)
+> [Week 1](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Analyseren#week-1) <br>
+  [Week 2](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Analyseren#week-2)
 
+## [Ontwerpen](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Ontwerpen)
+> [Week 1](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Ontwerpen#week-1) <br>
+  [Week 2](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Ontwerpen#week-2)
 
+## [Bouwen](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Bouwen)
+> [Week 1](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Bouwen#week-1) <br>
+  [Week 2](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Bouwen#week-2)
 
+## [Testen](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Testsen)
+> [Week 1](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Testen#week-1) <br>
+  [Week 2](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Testen#week-2)
 
-- [**Week 1**](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-1)
-     - [Analyseren](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-1#analyseren)
-     - [Ontwerpen](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-1#ontwerpen)
-     - [Bouwen](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-1#bouwen)
-     - [Testen](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-1#testen)
-     - [Integreren](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-1#integreren)
-     - [Code-Review](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-1#code-review)
-
-- [**Week 2 en 3**](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-2-en-3)
-     - [Ontwerpen](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-2#ontwerpen)
-     - [Bouwen](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-2#bouwen)
-     - [Testen](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-2#testen)
-     - [Integreren](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-2#integreren)
+## [Integreren](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Integreren)
+> [Week 1](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Integreren#week-1) <br>
+  [Week 2](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Integreren#week-2)
 
 # Definitions of Done
 
