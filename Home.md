@@ -24,8 +24,7 @@ De design challenge voor dit project is [hier](https://github.com/fdnd-agency/de
   [Week 2](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Testen#week-2)
 
 ## [Integreren](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Integreren)
-> [Week 1](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Integreren#week-1) <br>
-  [Week 2](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Integreren#week-2)
+> [Week 1, 2 & 3](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/1.-Integreren#week-1)
 
 # Definitions of Done
 
