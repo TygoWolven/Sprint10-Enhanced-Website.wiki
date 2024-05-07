@@ -1,5 +1,5 @@
 ### Feedback van de Opdrachtgever
-Tijdens het gesprek met de opdrachtgever hebben we de nieuwe aanpassingen besproken, en zijn we het over een aantal punten eens geworden:
+Tijdens het gesprek met de opdrachtgever hebben we de nieuwe aanpassingen besproken. Het meeste hiervan was achter de schermen, dat was een beetje lastig communiceren aangezien wij hier de 'professional' in horen te zijn. Iedergeval zijn er uit dit gesprek een aantal nieuwe ideeën komen rollen.
 
 **- Nieuwe pagina:<br>**
 _Een 'Over ons' pagina waarin wordt verteld wie ze zijn, en wat ze doen. Hierbij ook een uitleg over wat de gebruiker op de website kunt doen._
