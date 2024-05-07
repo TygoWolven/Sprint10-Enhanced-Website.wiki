@@ -27,6 +27,7 @@ De design challenge voor dit project is [hier](https://github.com/fdnd-agency/de
 > [Week 1, 2 & 3](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/5.-Integreren#week-1-2--3)
 
 ## [Sprint Review](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/Sprint-Review)
+> [Feedback van de Opdrachtgever](https://github.com/TygoWolven/Sprint10-Enhanced-Website/wiki/Sprint-Review#feedback-van-de-opdrachtgever)
 
 # Definitions of Done
 
